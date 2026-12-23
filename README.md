@@ -1,6 +1,6 @@
 # Boodoo Meteor Starter
 
-Official Meteor + React + TypeScript starter repository for **Boodoo Framework** (`boodoo@^1.4.5`).
+Official Meteor + React + TypeScript starter repository for **Boodoo Framework** (`boodoo@^1.4.6`).
 
 ## Prerequisites
 
